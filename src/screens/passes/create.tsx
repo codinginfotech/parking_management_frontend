@@ -100,7 +100,7 @@ export default function CreatePassScreen() {
           onChangeText={setHolderPhone}
           keyboardType="number-pad"
           maxLength={10}
-          placeholder="98765 43210"
+          placeholder="00000 00000"
         />
         <View style={{ flexDirection: 'row', gap: spacing.md }}>
           <TextField

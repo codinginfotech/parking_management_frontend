@@ -118,7 +118,7 @@ export default function RegisterScreen() {
           onChangeText={update('fullName')}
           error={errors.fullName}
           autoComplete="name"
-          placeholder="Ayaan Pathan"
+          placeholder="Full name"
         />
         <TextField
           label="Business name"
@@ -144,7 +144,7 @@ export default function RegisterScreen() {
           error={errors.phone}
           keyboardType="number-pad"
           maxLength={10}
-          placeholder="98765 43210"
+          placeholder="00000 00000"
         />
         <TextField
           label="Password"
