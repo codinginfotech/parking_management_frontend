@@ -108,7 +108,7 @@ export default function CreateStaffScreen() {
           error={errors.phone}
           keyboardType="number-pad"
           maxLength={10}
-          placeholder="98765 43210"
+          placeholder="00000 00000"
         />
         <TextField
           label="Temporary password"

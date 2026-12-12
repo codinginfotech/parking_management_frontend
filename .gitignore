@@ -1,5 +1,10 @@
 node_modules/
 .expo/
+android/
+ios/
+android/app/build/
+android/.gradle/
+.gradle/
 dist/
 web-build/
 expo-env.d.ts
@@ -12,7 +17,5 @@ expo-env.d.ts
 .env
 .env.local
 .env.*.local
-ios/
-android/
 .DS_Store
 *.log
